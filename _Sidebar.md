@@ -14,6 +14,9 @@ _"NI LabVIEW palettes contain hundreds of useful VIs and functions, but, when yo
 - [Build Array/Cluster of References](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Build-Array-or-Cluster-of-References)
 - [Cluster Auto‐Sizing](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Cluster-Auto%E2%80%90Sizing)
 - [Remove Unused Terminals on Nodes](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Remove-Unused-Terminals-on-Nodes)
+- [Smart Open VI Location in Explorer Window](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Smart-Open-VI-Location-in-Explorer-Window)
+- [Refresh Palette](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Refresh-Palette)
+- [Erease Data(Clear Data)](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Erease-Data(Clear-Data))
 
 **3rd-Party QuickDrops**
 - [Arrange VI Window](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Arrange-VI-Window)
@@ -21,3 +24,4 @@ _"NI LabVIEW palettes contain hundreds of useful VIs and functions, but, when yo
 - [State Machine from Enum](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/State-Machine-from-Enum)
 - [While Loop Subdiagram Label](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/While-Loop-Subdiagram-Label)
 - [Arrange VI Window](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Arrange-VI-Window)
+- [Clone Controls](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Clone-Controls)
