@@ -1,0 +1,1 @@
+After some chane of Control/Function Pallette, you can manually update the pallette with this quickdrop.
