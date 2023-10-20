@@ -1,11 +1,4 @@
-<a href="https://www.vipm.io/package/labview_quickdrops_manager/"> <img src="https://www.vipm.io/package/labview_quickdrops_manager/badge.svg?metric=installs"></a> <a href="https://www.vipm.io/package/labview_quickdrops_manager/"><img src="https://www.vipm.io/package/labview_quickdrops_manager/badge.svg?metric=stars"></a>
-
-**NEVSTOP QD Shortcuts(Choosing Dialog)**
-NEVSTOP Quickdrops. Using a choosing dialog for quick QD selection.
-
-```
-Default Shortcut - [Q]
-```
+**LabVIEW QuickDrops Manager**, which is also a quickdrop itself, assists in managing your quickdrops. With this tool, there is no need to assign a key to each quick drop and remember it; simply type keywords to search for and execute the desired action. Additional quickdrops have been added. For more information, please visit the wiki: https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki
 
 **LabVIEW Built-in QuickDrops**
 - [Insert](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Insert)
