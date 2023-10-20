@@ -13,7 +13,7 @@ _"NI LabVIEW palettes contain hundreds of useful VIs and functions, but, when yo
 **NEVSTOP Quick Drops**
 - [Build Array/Cluster of References](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Build-Array-or-Cluster-of-References)
 - [Cluster Auto‐Sizing](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Cluster-Auto%E2%80%90Sizing)
-
+- [Remove Unused Terminals on Nodes](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Remove-Unused-Terminals-on-Nodes)
 
 **3rd-Party QuickDrops**
 - [Arrange VI Window](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Arrange-VI-Window)
