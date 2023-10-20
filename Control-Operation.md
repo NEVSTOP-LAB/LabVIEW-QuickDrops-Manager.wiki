@@ -1,0 +1,5 @@
+- `Reset Origin` : Resets the origin for all panes or the block diagram.
+- `Hide Controls`/`Show Controls`
+- `Enable Controls`/`Disble Controls`/`Disable&Grayout Controls`
+- `Copy Boolean Caption to Boolean Text` : Copy selected boolean's caption to boolean text. If the booleans have no caption, label Text will be used instead.
+- `Toggle Digital Increment Decrement Visible ( Swithc Show Or Hide ).vi`
