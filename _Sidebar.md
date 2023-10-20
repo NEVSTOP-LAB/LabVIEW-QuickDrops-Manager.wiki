@@ -2,15 +2,16 @@
 <a href="https://www.vipm.io/package/labview_quickdrops_manager/"> <img src="https://www.vipm.io/package/labview_quickdrops_manager/badge.svg?metric=installs"></a>
 <a href="https://www.vipm.io/package/labview_quickdrops_manager/"><img src="https://www.vipm.io/package/labview_quickdrops_manager/badge.svg?metric=stars"></a>
 
-### Included Quickdrop List:
+### LabVIEW Built-in QuickDrops
 
-**LabVIEW Built-in QuickDrops**
 - [Insert](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Insert)
 - [Replace](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Replace)
 - [Move Labels](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Move-Labels)
 - [Remove And Rewire](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Remove-And-Rewire)
 - [Wire Multiple Objects Together](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Wire-Multiple-Objects-Together)
 - [Wire All Terminals](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Wire-All-Terminals)
+
+### Additional Quickdrops 
 
 **NEVSTOP Quick Drops**
 - [Build Array/Cluster of References](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Build-Array-or-Cluster-of-References)
