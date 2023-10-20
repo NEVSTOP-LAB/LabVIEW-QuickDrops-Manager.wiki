@@ -10,8 +10,14 @@ _"NI LabVIEW palettes contain hundreds of useful VIs and functions, but, when yo
 - [Wire Multiple Objects Together](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Wire-Multiple-Objects-Together)
 - [Wire All Terminals](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Wire-All-Terminals)
 
+**NEVSTOP Quick Drops**
+- [Build Array/Cluster of References](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Build-Array-or-Cluster-of-References)
+- [Cluster Auto‐Sizing](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Cluster-Auto%E2%80%90Sizing)
+
+
 **3rd-Party QuickDrops**
 - [Arrange VI Window](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Arrange-VI-Window)
 - [Create a Place VI Contents](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Create-a-Place-VI-Contents)
 - [State Machine from Enum](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/State-Machine-from-Enum)
 - [While Loop Subdiagram Label](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/While-Loop-Subdiagram-Label)
+- [Arrange VI Window](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Arrange-VI-Window)
