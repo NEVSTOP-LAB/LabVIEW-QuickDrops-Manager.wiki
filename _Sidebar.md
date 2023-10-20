@@ -2,6 +2,13 @@ _"NI LabVIEW palettes contain hundreds of useful VIs and functions, but, when yo
 
 -- [Boost Productivity with Quick Drop](https://www.ni.com/en/support/documentation/supplemental/08/boost-labview-productivity-with-quick-drop.html)
 
+**NEVSTOP QD Shortcuts(Choosing Dialog)**
+NEVSTOP Quickdrops. Using a choosing dialog for quick QD selection.
+
+```
+Default Shortcut - [Q]
+```
+
 **LabVIEW Built-in QuickDrops**
 - [Insert](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Insert)
 - [Replace](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Replace)
@@ -17,6 +24,7 @@ _"NI LabVIEW palettes contain hundreds of useful VIs and functions, but, when yo
 - [Smart Open VI Location in Explorer Window](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Smart-Open-VI-Location-in-Explorer-Window)
 - [Refresh Palette](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Refresh-Palette)
 - [Erease Data(Clear Data)](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Erease-Data(Clear-Data))
+- [Control Operation](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Control-Operation)
 
 **3rd-Party QuickDrops**
 - [Arrange VI Window](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Arrange-VI-Window)
