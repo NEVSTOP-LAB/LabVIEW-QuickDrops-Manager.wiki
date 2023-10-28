@@ -1,6 +1,7 @@
 
 <a href="https://www.vipm.io/package/labview_quickdrops_manager/"> <img src="https://www.vipm.io/package/labview_quickdrops_manager/badge.svg?metric=installs"></a>
 <a href="https://www.vipm.io/package/labview_quickdrops_manager/"><img src="https://www.vipm.io/package/labview_quickdrops_manager/badge.svg?metric=stars"></a>
+[![GitHub all releases](https://img.shields.io/github/downloads/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/total)](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/releases)
 
 ### LabVIEW Built-in QuickDrops
 
