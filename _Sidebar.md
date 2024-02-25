@@ -23,6 +23,7 @@
 - [Refresh Palette](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Refresh-Palette)
 - [Erease Data(Clear Data)](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Erease-Data(Clear-Data))
 - [Control Operation](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Control-Operation)
+- [Fit VI Window to Content](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Fit-VI-Window-to-Content)
 
 **3rd-Party QuickDrops**
 - [Arrange VI Window](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Arrange-VI-Window)
