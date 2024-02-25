@@ -3,3 +3,6 @@
 - `Enable Controls`/`Disble Controls`/`Disable&Grayout Controls`
 - `Copy Boolean Caption to Boolean Text` : Copy selected boolean's caption to boolean text. If the booleans have no caption, label Text will be used instead.
 - `Toggle Digital Increment Decrement Visible ( Swithc Show Or Hide ).vi`
+- `Convert to Hex Display`: Change String/Numeric Controls to hex display
+- `Convert to Binary Display`: Change Numeric Controls to binary display
+- `Convert to Normal Display`: Change String/Numeric Controls to Normal display
