@@ -13,10 +13,5 @@
 
 ## Development Environment
 
-- LabVEW 2014
+- LabVEW 2017
 - VIPM 2020.3
-
-### Dependencies
-
-- [OpenG Libraries](http://sine.ni.com/nips/cds/view/p/lang/zhs/nid/209027)
-- [MGI Libraries](https://www.vipm.io/package/mgi_lib_mgi_library/)
