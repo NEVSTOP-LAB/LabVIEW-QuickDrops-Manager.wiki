@@ -1,1 +1,1 @@
-After some chane of Control/Function Pallette, you can manually update the pallette with this quickdrop.
+After some change of the Control/Function palette, you can manually update the palette with this quickdrop.

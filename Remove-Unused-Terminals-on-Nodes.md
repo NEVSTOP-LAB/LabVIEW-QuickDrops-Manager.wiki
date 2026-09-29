@@ -1,4 +1,4 @@
-Help users select Bundler nodes, Unbundler nodes and Property nodes to remove unused terminals.
+Helps people select Bundler nodes, Unbundler nodes and Property nodes to remove unused terminals.
 
 Works for:
 - Bundle By Name (Bundler > NamedBundler)

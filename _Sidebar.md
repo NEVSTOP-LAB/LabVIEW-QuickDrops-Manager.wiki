@@ -16,19 +16,24 @@
 ### Additional Quickdrops 
 
 **NEVSTOP Quick Drops**
+- [NEVSTOP QD Shortcuts](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/NEVSTOP-QD-Shortcuts)
+- [Align and Distribute](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Align-and-Distribute)
 - [Build Array/Cluster of References](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Build-Array-or-Cluster-of-References)
 - [Cluster Auto‐Sizing](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Cluster-Auto%E2%80%90Sizing)
+- [Colour Up Structures](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/ColourUpStructures)
+- [Control Operation](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Control-Operation)
+- [Erease Data(Clear Data)](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Erease-Data(Clear-Data))
+- [Fit VI Window to Content](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Fit-VI-Window-to-Content)
+- [Insert Bundle Unbundle](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Insert-Bundle-Unbundle)
+- [Refresh Palette](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Refresh-Palette)
 - [Remove Unused Terminals on Nodes](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Remove-Unused-Terminals-on-Nodes)
 - [Smart Open VI Location in Explorer Window](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Smart-Open-VI-Location-in-Explorer-Window)
-- [Refresh Palette](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Refresh-Palette)
-- [Erease Data(Clear Data)](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Erease-Data(Clear-Data))
-- [Control Operation](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Control-Operation)
-- [Fit VI Window to Content](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Fit-VI-Window-to-Content)
+- [String to Enum](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/String-to-Enum)
+- [NEVSTOP QuickDrop Utilities](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/NEVSTOP-QuickDrop-Utilities)
 
 **3rd-Party QuickDrops**
 - [Arrange VI Window](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Arrange-VI-Window)
+- [Clone Controls](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Clone-Controls)
 - [Create a Place VI Contents](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Create-a-Place-VI-Contents)
 - [State Machine from Enum](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/State-Machine-from-Enum)
 - [While Loop Subdiagram Label](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/While-Loop-Subdiagram-Label)
-- [Arrange VI Window](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Arrange-VI-Window)
-- [Clone Controls](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/Clone-Controls)
