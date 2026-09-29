@@ -13,7 +13,7 @@
 - [Wire Multiple Objects Together](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Wire-Multiple-Objects-Together)
 - [Wire All Terminals](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/LabVIEW-Built%E2%80%90in-QuickDrops-%E2%80%90-Wire-All-Terminals)
 
-### Additional Quickdrops 
+### Additional Quickdrops
 
 **NEVSTOP Quick Drops**
 - [NEVSTOP QD Shortcuts](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager/wiki/NEVSTOP-QD-Shortcuts)
